@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="stylesheet" href="../assets/css/preview/app-preview.css"><body><div class="wrap"><nav class="tabs" aria-label="GHOSTBIT sections">
+      <button class="tab active" data-tab="sender"><span class="tab-number">01</span> Create message</button>
+      <button class="tab" data-tab="receiver"><span class="tab-number">02</span> Open message</button>
+    </nav>
+
+    <section id="sender" class="panel">
+      <div class="panel-heading"><div><div class="section-kicker">SENDER</div><h2>Create a hidden message</h2><p class="desc">Write your message, choose a password, and add some everyday text to hide it in.</p></div><div class="step-icon" aria-hidden="true">↗</div></div>
+      <label for="plain">MESSAGE TO PROTECT</label>
+      <textarea id="plain" placeholder="Write the message you want to keep private…">Meet me tomorrow. I have something important to discuss.</textarea>
+      <div class="grid">
+        <div><label for="sendPassword">PASSWORD</label><input id="sendPassword" value="xxxxxxxxxxxxxxxxxxxxxx" type="password" autocomplete="new-password" placeholder="Choose a strong password"><p class="field-hint">Use at least 14 characters; a unique 4–5 word passphrase is better. You’ll need it to open the message.</p></div>
+        <div><label for="cover">VISIBLE COVER TEXT</label><textarea id="cover" class="short" placeholder="Write an ordinary note to carry the hidden data…">Hi Sam! Hope your week is going well. Coffee soon?</textarea><p class="field-hint">The longer your message, the longer this text needs to be. Use English letters, numbers and punctuation.</p></div>
+      </div>
+      <div class="actions"><button class="action primary" id="encryptHide">Hide message <span aria-hidden="true">→</span></button><button class="secondary action" id="clearSender">Clear</button></div>
+      <div class="output"><div class="output-heading"><label for="hiddenOutput">HIDDEN TEXT</label><span class="output-tag">Ready to share</span></div><textarea id="hiddenOutput" readonly placeholder="Your finished text will appear here…"></textarea><div class="actions output-actions"><button class="secondary action" id="copyHidden" disabled><span aria-hidden="true">▣</span> Copy hidden text</button></div></div>
+      <div id="senderStatus" class="status" aria-live="polite"><span class="status-mark">●</span> Ready. Your message stays on this device.</div>
+    </section></div></body></html>

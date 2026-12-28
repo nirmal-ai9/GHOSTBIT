@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="stylesheet" href="../assets/css/preview/app-preview.css"><body><div class="wrap"><nav class="tabs" aria-label="GHOSTBIT sections">
+      <button class="tab" data-tab="sender"><span class="tab-number">01</span> Create message</button>
+      <button class="tab active" data-tab="receiver"><span class="tab-number">02</span> Open message</button>
+    </nav>
+
+    <section id="receiver" class="panel">
+      <div class="panel-heading"><div><div class="section-kicker">RECEIVER</div><h2>Reveal a hidden message</h2><p class="desc">Paste the complete text you received and enter the same password used to hide it.</p></div><div class="step-icon" aria-hidden="true">↙</div></div>
+      <label for="received">RECEIVED TEXT</label>
+      <textarea id="received" placeholder="Paste the complete hidden text here…">Hi Sam! Hope your week is going well. Coffee soon?</textarea>
+      <div id="legacyV5KeyBox" hidden>
+        <label for="legacyV5ConcealKey">KEY FOR OLDER MESSAGES</label>
+        <input id="legacyV5ConcealKey" type="password" autocomplete="off" placeholder="Only needed for older messages">
+        <p class="field-hint">New messages only need your password.</p>
+      </div>
+      <label for="receivePassword">PASSWORD</label>
+      <input id="receivePassword" value="xxxxxxxxxxxxxxxxxxxxxx" type="password" autocomplete="current-password" placeholder="Enter the original password">
+      <div class="actions"><button class="action primary" id="extractDecrypt">Reveal message <span aria-hidden="true">→</span></button><button class="secondary action" id="clearReceiver">Clear</button></div>
+      <div class="output"><label for="recovered">RECOVERED MESSAGE</label><textarea id="recovered" readonly placeholder="Your message will appear here…"></textarea></div>
+      <div id="receiverStatus" class="status" aria-live="polite"><span class="status-mark">●</span> Waiting for hidden text.</div>
+    </section></div></body></html>
