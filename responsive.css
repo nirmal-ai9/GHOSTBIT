@@ -1,0 +1,27 @@
+@media(max-width:800px){section,.hero{padding-block:72px}
+#menu{display:block;background:none;color:inherit;border:1px solid #ffffff50;padding:8px 14px}
+#links{display:none;position:absolute;inset:100% 0 auto;background:var(--ink);padding:20px var(--x);flex-direction:column}
+#links.open{display:flex}
+
+.tabs{grid-template-columns:1fr}
+.tabs button{display:flex;gap:16px;align-items:center}
+.tabs small{font-size:1rem}
+.devices{flex-direction:column;align-items:center}
+.laptop{width:92%}
+.phone{width:min(100%,320px);margin:40px 0 0}
+.flow li,.mcp-types{grid-template-columns:1fr}
+.flow li{gap:6px}
+.product-card,.mcp-types{padding-left:0}
+.mcp-card+.mcp-card{border-left:0;padding-left:0}
+.paths p{font-size:.7rem;gap:8px}
+}
+
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+
+@media (max-width: 380px) {
+  .contact-band h2 { font-size: 2.5rem; }
+  .family-heading { flex-direction: column; gap: 8px; }
+}

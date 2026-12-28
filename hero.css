@@ -1,0 +1,53 @@
+.hero {
+  min-height:92svh;
+  padding-top:72px;
+  background:radial-gradient(60% 50% at 75% 55%,#16245c,transparent);
+}
+
+.lens {
+  position:relative;
+  margin:56px 0 8px;
+  font:clamp(1.1rem,3.6vw,3.2rem)/2.4 "IBM Plex Mono",monospace;
+  border-block:1px solid #ffffff2a;
+  touch-action:pan-y;
+  --mx:65%;
+  cursor:crosshair;
+}
+
+.lens p {
+  max-width:none;
+  white-space:nowrap;
+}
+
+.under {
+  position:absolute;
+  inset:0;
+  background:var(--blue);
+  color:#fff;
+  clip-path:circle(90px at var(--mx) 50%);
+}
+
+.under b {
+  font-size:.28em;
+  display:inline-block;
+  width:0;
+  transform:translate(-1.5em,1.8em);
+  font-weight:400;
+}
+
+.hint {
+  color:var(--mute);
+}
+
+.intro {
+  display:flex;
+  flex-wrap:wrap;
+  gap:28px;
+  align-items:center;
+  margin-top:48px;
+}
+
+.intro p {
+  width:100%;
+  font-size:1.3rem;
+}

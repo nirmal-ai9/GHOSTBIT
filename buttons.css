@@ -1,0 +1,22 @@
+.button,button {
+  font:500 1rem "Bricolage Grotesque",sans-serif;
+  cursor:pointer;
+}
+
+.button {
+  display:inline-block;
+  padding:15px 26px;
+  background:var(--blue);
+  color:#fff;
+  text-decoration:none;
+  clip-path:polygon(0 0,100% 0,100% 65%,calc(100% - 14px) 100%,0 100%);
+  transition:translate .2s;
+}
+
+.button:hover {
+  translate:4px -2px;
+}
+
+.button:active {
+  translate:0;
+}

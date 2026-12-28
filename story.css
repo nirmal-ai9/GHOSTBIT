@@ -1,0 +1,73 @@
+#story {
+  clip-path:polygon(0 56px,100% 0,100% 100%,0 100%);
+}
+
+.tabs {
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+}
+
+.tabs button {
+  background:none;
+  border:0;
+  border-top:2px solid #0003;
+  padding:16px 8px 16px 0;
+  text-align:left;
+  color:inherit;
+}
+
+.tabs small {
+  display:block;
+  font:2rem "IBM Plex Mono";
+}
+
+.tabs [aria-selected=true] {
+  border-color:#1747d1;
+  color:#1747d1;
+}
+
+.pane {
+  min-height:260px;
+  padding-top:48px;
+  animation:in .5s;
+}
+
+@keyframes in{from{opacity:0;clip-path:inset(0 100% 0 0)}
+to{clip-path:inset(0)}
+}
+
+
+.big {
+  font-size:clamp(1.6rem,4.5vw,4rem);
+  margin-bottom:24px;
+}
+
+.mono {
+  font-family:"IBM Plex Mono";
+  font-size:.65em;
+}
+
+u {
+  display:inline-block;
+  width:3px;
+  height:1em;
+  background:#1747d1;
+  margin-inline:2px;
+}
+
+.route {
+  display:flex;
+  gap:16px;
+  align-items:center;
+}
+
+.route i,.paths i {
+  flex:1;
+  height:2px;
+  background:repeating-linear-gradient(90deg,var(--blue) 0 10px,transparent 0 18px);
+  animation:go 1s linear 4;
+}
+
+@keyframes go{to{background-position:36px 0}
+}
+

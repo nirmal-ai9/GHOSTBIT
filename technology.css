@@ -1,0 +1,34 @@
+.flow {
+  list-style:none;
+  padding:0;
+}
+
+.flow li {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:24px;
+  padding:28px 0 28px 28px;
+  border-left:2px solid #1747d1;
+  position:relative;
+}
+
+.flow li:before {
+  content:"";
+  position:absolute;
+  left:-7px;
+  top:44px;
+  width:12px;
+  height:12px;
+  background:#1747d1;
+  rotate:45deg;
+}
+
+.flow b {
+  font-size:clamp(1.3rem,3vw,2.4rem);
+  line-height:1.2;
+}
+
+.note {
+  margin-top:40px;
+  font-size:.9rem;
+}

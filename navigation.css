@@ -1,0 +1,41 @@
+nav {
+  position:sticky;
+  top:0;
+  z-index:9;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px var(--x);
+  background:var(--ink);
+  border-bottom:1px solid #ffffff1c;
+}
+
+nav a {
+  text-decoration:none;
+}
+
+#links {
+  display:flex;
+  gap:28px;
+}
+
+#links a {
+  border-bottom:2px solid transparent;
+}
+
+#links a:hover,#links .on {
+  border-color:var(--blue);
+}
+
+.brand {
+  font-weight:800;
+}
+
+.brand span {
+  font-weight:300;
+  color:var(--blue);
+}
+
+#menu {
+  display:none;
+}

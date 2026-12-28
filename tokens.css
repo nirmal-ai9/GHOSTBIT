@@ -1,0 +1,7 @@
+:root {
+  --ink:#070a18;
+  --paper:#e9ecf2;
+  --blue:#4d7cff;
+  --mute:#8c96b3;
+  --x:clamp(20px,6vw,96px);
+}

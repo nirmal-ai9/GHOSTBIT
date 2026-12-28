@@ -1,0 +1,42 @@
+.preview {
+  font-size:.9rem;
+  color:var(--mute);
+  margin:28px 0 64px;
+}
+
+.switch {
+  display:flex;
+  flex-wrap:wrap;
+  gap:24px;
+  margin:28px 0 64px;
+}
+
+.switch button {
+  background:none;
+  border:0;
+  border-bottom:2px solid #ffffff30;
+  color:inherit;
+  padding:8px 0;
+}
+
+.switch [aria-pressed=true] {
+  border-color:var(--blue);
+}
+
+.browser {
+  border:1px solid #ffffff33;
+  border-top:32px solid #232940;
+  position:relative;
+}
+
+.browser span {
+  position:absolute;
+  top:-28px;
+  left:14px;
+  font-size:.8rem;
+}
+
+.browser video {
+  width:100%;
+  aspect-ratio:16/9;
+}
