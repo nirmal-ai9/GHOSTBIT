@@ -82,3 +82,33 @@ ul {
   font-size:.85rem;
   color:var(--mute);
 }
+
+
+.price-line {
+  display:flex;
+  align-items:baseline;
+  gap:12px;
+  margin:18px 0 12px;
+}
+
+.price-line strong {
+  font:800 clamp(2rem,4vw,3.2rem)/1 "Bricolage Grotesque",sans-serif;
+  letter-spacing:-.06em;
+  color:var(--blue);
+}
+
+.price-line strong span {
+  margin-left:4px;
+  font:500 .95rem "IBM Plex Mono",monospace;
+  letter-spacing:0;
+}
+
+.price-line>span {
+  color:var(--mute);
+  font-size:.85rem;
+}
+
+.status-line strong {
+  font-size:1.15rem;
+  letter-spacing:0;
+}
